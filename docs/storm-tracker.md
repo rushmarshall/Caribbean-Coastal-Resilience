@@ -1,6 +1,6 @@
 # 🌀 Atlantic Hurricane Season Tracker
 
-*Last updated: 2026-11-30 12:29 UTC*
+*Last updated: 2026-12-01 12:38 UTC*
 
 
 ---
