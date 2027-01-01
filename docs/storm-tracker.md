@@ -1,6 +1,6 @@
 # 🌀 Atlantic Hurricane Season Tracker
 
-*Last updated: 2026-12-31 12:27 UTC*
+*Last updated: 2027-01-01 12:27 UTC*
 
 
 ---
@@ -12,7 +12,7 @@
 
 ---
 
-## 2026 Season Statistics
+## 2027 Season Statistics
 
 | Metric | Count | Avg (1991–2020) |
 |--------|------:|:---------------:|
